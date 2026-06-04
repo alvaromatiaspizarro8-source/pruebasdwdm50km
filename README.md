@@ -1,5 +1,4 @@
 # Caracterización y Certificación de Enlaces DWDM
-## 2. Integrantes
 * Alvaro Matias Pizarro Castillo
 **Institución:** INACAP - Sede La Serena
 **Área:** Telecomunicaciones y Redes 
@@ -7,9 +6,11 @@
 
 ## 1. Objetivos de la Actividad
 
-* **Técnico:** Configurar y certificar un enlace de transporte óptico de 8 canales utilizando la plataforma HT6000 y fibra de 50 km.
+* **introduccion :** Configurar y certificar un enlace de transporte óptico de 8 canales utilizando la plataforma HT6000 y fibra de 50 km.
 Procedimiento de Acceso y Gestión a la Plataforma HTFuture HT6000
 Identificación del módulo de administración (NMU): En el chasis del equipo (independientemente de su factor de forma: 1U, 2U o 5U), localice la tarjeta de administración de red (NMU). Este módulo dispone de puertos de gestión Ethernet, generalmente etiquetados como LAN1, LAN2, entre otros.
+* **ESQUEMA LOGICO DE LA RED**
+<img width="768" height="645" alt="image" src="https://github.com/user-attachments/assets/21fdc4fb-80c2-4f9d-8699-170ac069e6f0" />
 
 Conexión física: Establezca una conexión directa utilizando un cable de red (estándar Cat6) desde el adaptador de red de su equipo informático hacia el puerto LAN1 del módulo NMU. Este es el puerto designado por el fabricante para la gestión local del dispositivo.
 
